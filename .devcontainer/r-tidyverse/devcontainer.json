@@ -9,7 +9,7 @@
       // "CRAN": "https://cloud.r-project.org",
       "R_BINARY_PACKAGES": "1",
       // "UNMINIMIZE": "unset-to-keep-minimized",
-      "JUPYTERLAB_VERSION": "4.6.6",
+      "JUPYTERLAB_VERSION": "4.6.7",
       // "RSTUDIO_VERSION": "2026.11.1+204",
       // "INSTALL_DEVTOOLS": "unset-to-not-install",
       "NODE_VERSION": "24.22.1",
